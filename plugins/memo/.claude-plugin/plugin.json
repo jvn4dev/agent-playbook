@@ -1,0 +1,9 @@
+{
+  "name": "memo",
+  "description": "항상 옆에 두는 메모장 패널: 메모·체크박스 할 일을 적어 두고, 보내기 버튼으로 바로 클로드에게 질문한다.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "jvn4dev",
+    "url": "https://github.com/jvn4dev"
+  }
+}

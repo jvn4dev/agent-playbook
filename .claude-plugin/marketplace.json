@@ -1,0 +1,13 @@
+{
+  "name": "jvn4dev",
+  "owner": { "name": "jvn4dev", "url": "https://github.com/jvn4dev" },
+  "description": "Claude Code와 Codex에서 함께 쓰는 개발 방식, 스킬, 모드 모음",
+  "plugins": [
+    { "name": "playbook", "source": "./plugins/playbook", "description": "티켓 처리부터 화면 검증, 인수인계까지 개발 흐름을 맡는 스킬 10개" },
+    { "name": "context-check", "source": "./plugins/context-check", "description": "입력창 위에 컨텍스트 사용률, 캐시 남은 시간, 구독 한도를 막대로 보여 주는 모드" },
+    { "name": "task-progress", "source": "./plugins/task-progress", "description": "지금 하는 작업과 진행률을 게임 로딩 바처럼 보여 주는 모드" },
+    { "name": "next-step", "source": "./plugins/next-step", "description": "턴이 끝날 때마다 다음에 시킬 만한 일 3개를 제안하는 모드" },
+    { "name": "work-map", "source": "./plugins/work-map", "description": "세션에서 읽고 고친 파일의 의존 관계를 그래프로 그리는 모드" },
+    { "name": "memo", "source": "./plugins/memo", "description": "세션 옆에 메모와 할 일을 적어 두고 바로 보내는 모드" }
+  ]
+}

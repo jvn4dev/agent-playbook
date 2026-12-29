@@ -1,0 +1,9 @@
+{
+  "name": "task-progress",
+  "description": "진행 중인 작업을 한 문장 요약과 퍼센트 진행 바로 프롬프트 위에 보여준다",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "jvn4dev",
+    "url": "https://github.com/jvn4dev"
+  }
+}

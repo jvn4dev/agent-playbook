@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+# 모드를 불러올 때 만들어지는 타입 선언
+plugins/*/.claude-plugin/types/
+.claude/settings.local.json
+.agents/

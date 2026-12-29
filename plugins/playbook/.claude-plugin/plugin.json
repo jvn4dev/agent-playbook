@@ -1,0 +1,5 @@
+{
+  "name": "playbook",
+  "description": "티켓 처리, 커밋, PR, 셀프 리뷰, 화면 검증, 인수인계까지 앱 개발 흐름을 맡는 스킬 모음",
+  "author": { "name": "jvn4dev", "url": "https://github.com/jvn4dev" }
+}

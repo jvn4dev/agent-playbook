@@ -1,0 +1,9 @@
+{
+  "name": "context-check",
+  "description": "입력창 위에 컨텍스트 사용률과 구독 한도(5시간 세션·7일 주간·지출)를 항목별 색상 바그래프로 표시한다 (읽기 전용).",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "jvn4dev",
+    "url": "https://github.com/jvn4dev"
+  }
+}

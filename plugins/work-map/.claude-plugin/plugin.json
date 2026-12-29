@@ -1,0 +1,9 @@
+{
+  "name": "work-map",
+  "description": "작업 지도 패널: 이번 세션에 읽고 고친 파일을 실시간으로 모아 파일·모듈 의존 관계를 화살표 그래프로 보여 준다.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "jvn4dev",
+    "url": "https://github.com/jvn4dev"
+  }
+}
