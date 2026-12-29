@@ -29,6 +29,15 @@ claude plugin marketplace add jvn4dev/agent-playbook && claude plugin install pl
 codex plugin marketplace add jvn4dev/agent-playbook && codex plugin add playbook@jvn4dev
 ```
 
+이렇게 설치한 기기에서 새 버전을 받을 때:
+
+```bash
+# Claude Code
+claude plugin marketplace update jvn4dev && claude plugin update playbook@jvn4dev
+# Codex
+codex plugin marketplace upgrade jvn4dev && codex plugin add playbook@jvn4dev
+```
+
 ### Claude Code 클라우드 세션 (claude.ai/code)
 
 내 컴퓨터에 설치한 플러그인과 지침은 클라우드 세션에 따라가지 않는다. 아래는 공식 문서를 보고 적은 방법이고 아직 직접 돌려 보지 않았다.
@@ -59,7 +68,7 @@ mkdir -p ~/.claude && cp ~/agent-playbook/AGENTS.md ~/.claude/CLAUDE.md
 | `start` | 티켓을 재현, 수정, 화면 검증, 커밋, PR, 병합, dev 빌드, QA 전달까지 처리한다 |
 | `cm` | 이번 세션의 변경을 `[티켓] prefix: 한국어 요약`으로 커밋한다 |
 | `create-pr` | 30초 안에 읽히는 PR을 만든다 |
-| `done` | draft PR → 셀프 리뷰 → 수정을 막는 결함이 없어질 때까지 반복한다 |
+| `done` | draft PR을 올리고, 병합을 막는 결함이 없어질 때까지 리뷰와 수정을 반복한다 |
 | `verify-ios-sim` | 시뮬레이터에서 앱을 직접 조작해 증거를 남긴다 |
 | `a11y-id` | UI 자동화용 접근성 ID를 붙이고 등록표를 만든다 |
 | `event-log` | 분석 이벤트를 설계하고 심고 문서로 남긴다 |

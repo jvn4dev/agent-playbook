@@ -1,6 +1,6 @@
 ---
 name: done
-description: 현재 브랜치를 draft PR로 올리고, 코드 리뷰 → 수정 → 커밋을 막는 결함이 0이 될 때까지 반복한 뒤 PR을 open으로 바꾼다. `done <대상 브랜치>`로 사용(예 `done release/1.2.0`). 이미 PR이 있으면 `--review-only`로 리뷰와 수정만 한다. 사용자가 작업을 마무리하고 PR까지 검토해서 올려 달라고 할 때 사용.
+description: 현재 브랜치를 draft PR로 올리고, 병합을 막는 결함이 0이 될 때까지 코드 리뷰, 수정, 커밋을 반복한 뒤 PR을 open으로 바꾼다. `done <대상 브랜치>`로 사용(예 `done release/1.2.0`). 이미 PR이 있으면 `--review-only`로 리뷰와 수정만 한다. 사용자가 작업을 마무리하고 PR까지 검토해서 올려 달라고 할 때 사용.
 ---
 
 # done: draft PR → 셀프 리뷰 → 수정 → open
