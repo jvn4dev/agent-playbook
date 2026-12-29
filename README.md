@@ -99,4 +99,9 @@ mkdir -p ~/.claude && cp ~/agent-playbook/AGENTS.md ~/.claude/CLAUDE.md
 
 - 원본은 이 저장소다. `~/agent-playbook`에서 고치고 push한 뒤, 다른 기기에서는 `git pull`을 받는다.
 - 로컬로 설치한 Claude Code는 새 세션이나 `/reload-plugins`에서 바로 반영된다. Codex는 복사본을 쓰므로 `install.sh`를 다시 돌린다.
-- 공개 저장소이므로 회사 이름, 동료, 티켓 번호, 내부 주소를 쓰지 않는다. push 전에 `scripts/check-public.py`가 기록 전체를 검사한다. 나만 아는 금지어는 저장소 밖 `~/.config/agent-playbook/denylist.txt`에 한 줄에 하나씩 적는다.
+- 공개 저장소이므로 회사 이름, 동료, 티켓 번호, 내부 주소를 쓰지 않는다. push 전에 `scripts/check-public.py`가 기록 전체를 검사한다. 나만 아는 금지어는 저장소 밖 `~/.config/agent-playbook/denylist.txt`에 한 줄에 하나씩 적는다. 저장소에 없는 파일이니 새 기기로는 직접 옮긴다.
+- 새 기기에서 고치기 전에 커밋 이메일을 GitHub noreply 주소로 둔다. 개인 이메일로 커밋하면 검사가 push를 막는다.
+
+```bash
+git -C ~/agent-playbook config user.email 77430059+jvn4dev@users.noreply.github.com
+```
